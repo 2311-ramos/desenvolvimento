@@ -1,0 +1,29 @@
+[
+    {
+        "titular": "joao miguel",
+        "agencia": "4763",
+        "numero": "8255-1",
+        "cpf": "13587654310",
+        "saldo": 0,
+        "senha": 676136,
+        "chavepix": []
+    },
+    {
+        "titular": "kayke ramos",
+        "agencia": "9627",
+        "numero": "8420-5",
+        "cpf": "743285631278",
+        "saldo": 0,
+        "senha": 529305,
+        "chavepix": []
+    },
+    {
+        "titular": "jean carlos Harmatiuk",
+        "agencia": "0001",
+        "numero": "5482-5",
+        "cpf": "12345678910",
+        "saldo": 0,
+        "senha": 476077,
+        "chavepix": []
+    }
+]
